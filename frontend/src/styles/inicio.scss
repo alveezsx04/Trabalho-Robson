@@ -1,0 +1,124 @@
+.pagina-inicio {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    header {
+        background-color: #000;
+        color: #fff;
+        padding: 10px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 4px solid #fff;
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            img {
+                height: 50px;
+            }
+
+            h1 {
+                font-size: 20px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+        }
+
+        .usuario-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            button {
+                background-color: transparent;
+                border: 1px solid #fff;
+                color: #fff;
+                padding: 5px 15px;
+                cursor: pointer;
+                border-radius: 4px;
+                font-weight: bold;
+
+                &:hover {
+                    background-color: #fff;
+                    color: #000;
+                }
+            }
+        }
+    }
+
+    .hero {
+        background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('maxresdefault.jpg'); 
+        background-size: cover;
+        background-position: center;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+
+        h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+    }
+
+    .conteudo {
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: -50px;
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 5px solid #000;
+
+            h3 {
+                margin-bottom: 15px;
+                color: #333;
+            }
+
+            .destaque {
+                font-size: 18px;
+                font-weight: bold;
+                color: #000;
+                margin-bottom: 5px;
+            }
+
+            .btn-ler {
+                margin-top: 15px;
+                background-color: #000;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                cursor: pointer;
+                border-radius: 4px;
+
+                &:hover {
+                    background-color: #333;
+                }
+            }
+        }
+    }
+
+    footer {
+        margin-top: auto;
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+    }
+}

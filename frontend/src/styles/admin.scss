@@ -1,0 +1,106 @@
+.pagina-admin {
+    min-height: 100vh;
+    background-color: #f4f6f8;
+    font-family: 'Segoe UI', sans-serif;
+
+    header {
+        background-color: #2c3e50;
+        color: white;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        button {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+
+            &:hover {
+                background-color: #c0392b;
+            }
+        }
+    }
+
+    main {
+        padding: 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+
+        .card-total {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 30px;
+            width: 200px;
+
+            h2 {
+                font-size: 16px;
+                color: #7f8c8d;
+                margin-bottom: 10px;
+            }
+
+            .numero {
+                font-size: 40px;
+                font-weight: bold;
+                color: #2c3e50;
+            }
+        }
+
+        .tabela-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+
+            h2 {
+                margin-bottom: 20px;
+                color: #2c3e50;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+
+                th, td {
+                    padding: 12px;
+                    text-align: left;
+                    border-bottom: 1px solid #eee;
+                }
+
+                th {
+                    background-color: #f8f9fa;
+                    color: #7f8c8d;
+                    font-weight: 600;
+                }
+                tr:nth-child(even) {
+                    background-color: #fcfcfc;
+                }
+
+                .badge {
+                    padding: 4px 8px;
+                    border-radius: 12px;
+                    font-size: 12px;
+                    font-weight: bold;
+                    text-transform: uppercase;
+
+                    &.admin {
+                        background-color: #e8f5e9;
+                        color: #2e7d32;
+                    }
+
+                    &.user {
+                        background-color: #e3f2fd;
+                        color: #1565c0;
+                    }
+                }
+            }
+        }
+    }
+}
